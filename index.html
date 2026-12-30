@@ -1,83 +1,978 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#170d20">
-<title>A Little New Year Adventure</title>
+<title>Our New Year Surprise 💖</title>
+
 <style>
-:root{--bg:#170d20;--panel:rgba(255,255,255,.075);--line:rgba(255,255,255,.13);--pink:#ff6fae;--rose:#ff3f83;--lilac:#c9a5ff;--cream:#fff4f8;--muted:#c9b9c8;--gold:#ffd58a}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--cream);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 15% 0%,#522044 0,transparent 36%),radial-gradient(ellipse at 90% 18%,#302052 0,transparent 34%),linear-gradient(145deg,#170d20,#211126 55%,#120d20);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.2;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:52px 52px;mask-image:linear-gradient(to bottom,#000,transparent 85%)}
-button{font:inherit;cursor:pointer}.shell{width:min(1040px,calc(100% - 32px));margin:auto;padding:28px 0 60px;position:relative}.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:34px}.brand{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#f5dce9;font-weight:750}.brand-mark{width:34px;height:34px;border-radius:12px;background:linear-gradient(135deg,var(--pink),#a77bff);display:grid;place-items:center;box-shadow:0 8px 28px #ff4f9650}.sound{border:1px solid var(--line);background:var(--panel);color:var(--cream);border-radius:99px;padding:9px 14px;font-size:12px}
-.hero{text-align:center;padding:22px 10px 30px}.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid #ff91bd55;background:#ff6fae12;color:#ffc4dc;border-radius:99px;padding:8px 13px;font-size:11px;letter-spacing:.15em;text-transform:uppercase}.eyebrow i{width:6px;height:6px;border-radius:50%;background:#ff8cba;box-shadow:0 0 12px #ff8cba}.hero h1{font-family:Georgia,serif;font-weight:500;letter-spacing:-.045em;font-size:clamp(42px,8vw,76px);line-height:.99;margin:22px 0 14px}.gradient{background:linear-gradient(100deg,#fff0f6 8%,#ff91bd 48%,#c6a5ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{max-width:540px;margin:0 auto;color:var(--muted);font-size:15px;line-height:1.7}.progress-card{max-width:650px;margin:28px auto 0;padding:15px 18px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.045);backdrop-filter:blur(14px);text-align:left}.progress-head{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#e9d8e5;margin-bottom:11px}.progress-track{height:6px;border-radius:99px;background:#ffffff16;overflow:hidden}.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--rose),var(--lilac));border-radius:99px;transition:width .5s ease}.progress-note{margin-top:9px;color:#bba9ba;font-size:11px}
-.task-nav{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin:30px auto 18px;max-width:800px}.nav-step{border:1px solid var(--line);background:#ffffff08;border-radius:15px;padding:11px 5px;text-align:center;color:#9f8d9f;transition:.25s}.nav-step .num{display:block;font-size:10px;letter-spacing:.12em;margin-bottom:5px}.nav-step .name{display:block;font-size:11px;font-weight:700}.nav-step.active{border-color:#ff83b8aa;background:#ff6fae18;color:#ffe0ed;box-shadow:0 0 25px #ff5b9c18}.nav-step.done{color:#ffd3e4;border-color:#ff8ab477}.stage{max-width:800px;margin:0 auto;border:1px solid var(--line);border-radius:28px;background:linear-gradient(145deg,rgba(255,255,255,.095),rgba(255,255,255,.035));box-shadow:0 25px 90px #0005;backdrop-filter:blur(20px);overflow:hidden;min-height:430px;position:relative}.stage:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;background:#ff5e9d13;filter:blur(45px);top:-170px;right:-80px;pointer-events:none}.stage-inner{position:relative;padding:clamp(22px,5vw,42px);min-height:430px;display:flex;flex-direction:column}.task-meta{display:flex;justify-content:space-between;align-items:center;color:#c9b8c8;font-size:11px;letter-spacing:.13em;text-transform:uppercase}.task-meta strong{color:#ffb3d0;font-weight:700}.task-title{font:500 clamp(32px,5vw,48px)/1.05 Georgia,serif;margin:23px 0 9px;letter-spacing:-.035em}.task-desc{color:var(--muted);font-size:14px;line-height:1.65;margin:0;max-width:560px}.play-area{flex:1;min-height:190px;display:grid;place-items:center;padding:24px 0 12px}.primary{border:0;border-radius:99px;padding:14px 23px;color:#2a1020;font-weight:800;font-size:13px;background:linear-gradient(105deg,#ff9ac3,#ffc0d9 52%,#d3b6ff);box-shadow:0 10px 30px #ff5e9d35;transition:transform .2s,box-shadow .2s}.primary:hover{transform:translateY(-2px);box-shadow:0 14px 36px #ff5e9d55}.secondary{border:1px solid var(--line);background:#ffffff0c;color:#f8e8f1;border-radius:99px;padding:12px 18px;font-size:12px}.center{text-align:center}.big-icon{font-size:72px;filter:drop-shadow(0 10px 24px #ff6fae55);animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px) rotate(3deg)}}.hint{font-size:12px;color:#bdaabb;margin-top:13px}.hidden{display:none!important}.door{width:150px;height:180px;border-radius:80px 80px 15px 15px;border:1px solid #ffc0dc88;background:linear-gradient(145deg,#ff8db9,#9e5eae);box-shadow:inset 0 0 0 8px #ffffff19,0 20px 45px #0005;display:grid;place-items:center;font-size:54px;position:relative;transition:transform .7s}.door.open{transform:perspective(500px) rotateY(-62deg);transform-origin:left}.balloon-field{width:100%;display:flex;justify-content:center;align-items:end;gap:clamp(5px,2vw,17px);flex-wrap:wrap;min-height:190px}.balloon{width:clamp(48px,9vw,68px);height:clamp(65px,12vw,90px);border:0;border-radius:52% 52% 48% 48%;position:relative;color:white;font-size:19px;box-shadow:inset -9px -8px 15px #0002,inset 7px 7px 12px #ffffff50,0 12px 22px #0002;animation:balloonFloat 2.5s ease-in-out infinite;transition:transform .18s,opacity .18s}.balloon:after{content:"";position:absolute;bottom:-10px;left:50%;width:2px;height:22px;background:#ffffff70}.balloon:nth-child(3n+1){background:linear-gradient(135deg,#ff8dbd,#e33f87)}.balloon:nth-child(3n+2){background:linear-gradient(135deg,#c8a5ff,#8061d5)}.balloon:nth-child(3n){background:linear-gradient(135deg,#ffc9a1,#f07986)}.balloon.popped{transform:scale(1.6);opacity:0;pointer-events:none}@keyframes balloonFloat{50%{translate:0 -9px}}
-.swipe-zone{width:min(330px,100%);height:180px;position:relative;display:grid;place-items:center;touch-action:pan-y}.swipe-card{position:absolute;width:100%;min-height:150px;padding:25px;border-radius:23px;border:1px solid #ffffff25;background:linear-gradient(140deg,#ff8bb733,#b18aff28);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 15px 40px #0003;user-select:none;touch-action:pan-y;transition:transform .2s}.swipe-card .emoji{font-size:34px;margin-bottom:10px}.swipe-card p{font:500 22px/1.25 Georgia,serif;margin:0}.swipe-actions{display:flex;gap:12px;margin-top:14px}.round-action{width:45px;height:45px;border-radius:50%;border:1px solid var(--line);background:#ffffff0c;color:#ffd7e7;font-size:18px}.catch-field{width:100%;height:190px;position:relative;overflow:hidden;border:1px solid #ffffff1b;border-radius:20px;background:linear-gradient(180deg,#ffffff08,#ff6fae0b)}.fall-heart{position:absolute;top:-35px;border:0;background:none;font-size:27px;animation:fall 4s linear forwards;filter:drop-shadow(0 4px 10px #ff4f8d70)}@keyframes fall{to{transform:translateY(235px) rotate(35deg);opacity:.2}}.score{font-size:13px;color:#ffd1e2;margin-bottom:10px}.puzzle{display:grid;grid-template-columns:repeat(3,76px);gap:6px}.tile{width:76px;height:76px;border-radius:13px;border:1px solid #ffffff25;background:linear-gradient(145deg,#ff9cc6,#9d7ce0);color:white;font-size:25px;box-shadow:inset 0 0 20px #ffffff22}.tile.blank{background:#ffffff08;border:1px dashed #ffffff35;box-shadow:none}.final-screen{text-align:center;padding:12px 0}.final-screen h2{font:500 clamp(38px,7vw,66px)/1.02 Georgia,serif;margin:18px 0 12px}.final-screen p{color:#ead7e4;line-height:1.8;max-width:520px;margin:0 auto}.final-heart{font-size:64px;animation:pulse 1.2s infinite}@keyframes pulse{50%{transform:scale(1.15)}}.sparkle{position:fixed;pointer-events:none;font-size:18px;animation:rise 1.2s ease-out forwards;z-index:20}@keyframes rise{to{transform:translateY(-100px) scale(.2);opacity:0}}.footer{text-align:center;color:#8f7c90;font-size:11px;margin-top:22px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:11px 16px;border-radius:99px;background:#fff0f7;color:#44152e;font-size:12px;font-weight:750;box-shadow:0 10px 30px #0005;z-index:30;opacity:0;transition:opacity .2s;pointer-events:none}.toast.show{opacity:1}
-@media(max-width:600px){.shell{width:min(100% - 22px,1040px);padding-top:18px}.topbar{margin-bottom:20px}.hero{padding-top:12px}.task-nav{gap:5px;margin-top:22px}.nav-step{padding:9px 2px;border-radius:11px}.nav-step .name{font-size:9px}.nav-step .num{font-size:9px}.stage,.stage-inner{min-height:455px}.stage-inner{padding:23px 19px}.task-title{margin-top:20px}.puzzle{grid-template-columns:repeat(3,66px)}.tile{width:66px;height:66px}.progress-card{padding:13px 14px}}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --pink: #ff7eb6;
+    --purple: #b99aff;
+    --dark: #130d20;
+    --white: #fff7fc;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    min-height: 100vh;
+    color: var(--white);
+    background:
+        radial-gradient(circle at 20% 20%, #49234f 0%, transparent 35%),
+        radial-gradient(circle at 80% 80%, #35235e 0%, transparent 35%),
+        var(--dark);
+    overflow-x: hidden;
+}
+
+.glow {
+    position: fixed;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.25;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.glow1 {
+    background: #ff4f9a;
+    top: -100px;
+    left: -100px;
+}
+
+.glow2 {
+    background: #8a5cff;
+    bottom: -100px;
+    right: -100px;
+}
+
+.container {
+    width: 100%;
+    max-width: 750px;
+    margin: auto;
+    padding: 25px 18px 50px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #ffffff30;
+    border-radius: 30px;
+    background: #ffffff10;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--pink);
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-size: clamp(30px, 7vw, 48px);
+    background: linear-gradient(90deg, #fff, #ff9bc8, #c6a6ff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.header p {
+    color: #d9cde8;
+    margin-top: 10px;
+}
+
+.progress-area {
+    margin-bottom: 22px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #d9cde8;
+    margin-bottom: 8px;
+}
+
+.progress-bar {
+    height: 7px;
+    background: #ffffff15;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--pink), var(--purple));
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+.task-nav {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.nav-dot {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #ffffff25;
+    background: #ffffff10;
+    color: #d8cce8;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-dot.active {
+    background: linear-gradient(135deg, var(--pink), var(--purple));
+    color: white;
+    border-color: transparent;
+    box-shadow: 0 0 15px #ff7eb655;
+}
+
+.nav-dot.completed {
+    background: #8d70d6;
+    color: white;
+}
+
+.card {
+    background: linear-gradient(145deg, #ffffff13, #ffffff06);
+    border: 1px solid #ffffff20;
+    border-radius: 25px;
+    padding: 30px 22px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 20px 60px #00000030;
+    text-align: center;
+    min-height: 390px;
+    animation: appear 0.5s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.task-number {
+    color: var(--pink);
+    letter-spacing: 3px;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+.card h2 {
+    font-size: clamp(25px, 5vw, 34px);
+    margin-bottom: 12px;
+}
+
+.description {
+    color: #d9cde8;
+    line-height: 1.7;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(135deg, #ff7eb6, #a78bfa);
+    box-shadow: 0 8px 25px #ff7eb630;
+    transition: transform 0.2s;
+    margin: 5px;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn.secondary {
+    background: #ffffff15;
+    border: 1px solid #ffffff25;
+    box-shadow: none;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Task 1 */
+
+.door {
+    width: 150px;
+    height: 190px;
+    margin: 20px auto;
+    border: 3px solid #ffb5d8;
+    border-radius: 12px 12px 0 0;
+    background: linear-gradient(135deg, #6d3b85, #2b173e);
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    box-shadow: 0 0 30px #ff7eb630;
+    transition: 0.5s;
+}
+
+.door.open {
+    transform: perspective(500px) rotateY(-25deg);
+    opacity: 0.5;
+}
+
+.door-knob {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    font-size: 20px;
+}
+
+/* Task 2 */
+
+.balloon-area {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 400px;
+    margin: 20px auto;
+}
+
+.balloon {
+    width: 55px;
+    height: 70px;
+    border-radius: 50% 50% 45% 45%;
+    cursor: pointer;
+    position: relative;
+    animation: float 2s ease-in-out infinite alternate;
+    transition: 0.2s;
+}
+
+.balloon::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 25px;
+    background: #ffffff70;
+    bottom: -22px;
+    left: 50%;
+}
+
+.balloon.popped {
+    transform: scale(0);
+    opacity: 0;
+    pointer-events: none;
+}
+
+@keyframes float {
+    from { transform: translateY(0); }
+    to { transform: translateY(-10px); }
+}
+
+/* Task 3 */
+
+.swipe-area {
+    overflow: hidden;
+    max-width: 400px;
+    margin: 15px auto;
+    touch-action: pan-y;
+}
+
+.swipe-card {
+    background: linear-gradient(135deg, #ff7eb620, #a78bfa20);
+    border: 1px solid #ffffff20;
+    border-radius: 20px;
+    padding: 35px 20px;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    cursor: grab;
+    user-select: none;
+}
+
+.swipe-card .emoji {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.swipe-card p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.swipe-counter {
+    color: var(--pink);
+    font-size: 13px;
+    margin: 15px 0;
+}
+
+/* Task 4 */
+
+.heart-area {
+    height: 240px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #ffffff08;
+    border: 1px solid #ffffff15;
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+.falling-heart {
+    position: absolute;
+    font-size: 32px;
+    cursor: pointer;
+    animation: fall 3s linear forwards;
+    user-select: none;
+}
+
+@keyframes fall {
+    from { top: -40px; }
+    to { top: 250px; }
+}
+
+/* Task 5 */
+
+.puzzle {
+    display: grid;
+    grid-template-columns: repeat(3, 75px);
+    grid-template-rows: repeat(3, 75px);
+    gap: 7px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.puzzle-tile {
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #ff7eb6, #a78bfa);
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.puzzle-tile.empty {
+    background: #ffffff08;
+    border: 1px dashed #ffffff25;
+    cursor: default;
+}
+
+/* Task 6 */
+
+.final-message {
+    padding: 20px 0;
+}
+
+.final-message h2 {
+    font-size: clamp(30px, 7vw, 45px);
+    background: linear-gradient(90deg, #ff9bc8, #d1b8ff, #fff);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.big-heart {
+    font-size: 75px;
+    margin: 20px 0;
+    animation: heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+}
+
+.final-message p {
+    line-height: 1.8;
+    color: #f1dffb;
+    margin: 15px auto;
+    max-width: 500px;
+}
+
+.sparkle {
+    position: fixed;
+    pointer-events: none;
+    font-size: 20px;
+    animation: sparkle 1.5s ease-out forwards;
+    z-index: 100;
+}
+
+@keyframes sparkle {
+    from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }
+    to {
+        transform: translateY(-100px) scale(0);
+        opacity: 0;
+    }
+}
+
+.footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #b9a9ce;
+    font-size: 12px;
+}
+
+@media (max-width: 480px) {
+    .card {
+        padding: 25px 15px;
+    }
+
+    .puzzle {
+        grid-template-columns: repeat(3, 65px);
+        grid-template-rows: repeat(3, 65px);
+    }
+}
 </style>
 </head>
+
 <body>
-<div class="shell">
-  <header class="topbar">
-    <div class="brand"><span class="brand-mark">✦</span> A LITTLE SURPRISE</div>
-    <button class="sound" id="soundBtn" aria-label="Toggle sound">♫ Sound off</button>
-  </header>
-  <section class="hero">
-    <div class="eyebrow"><i></i> A little midnight magic</div>
-    <h1>One more year.<br><span class="gradient">A thousand new memories.</span></h1>
-    <p>A tiny adventure made just for you. Complete each little challenge and follow the sparkles to your New Year surprise.</p>
-    <div class="progress-card">
-      <div class="progress-head"><span>YOUR ADVENTURE</span><strong id="progressText">0 / 6 complete</strong></div>
-      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
-      <div class="progress-note" id="progressNote">Your first surprise is waiting…</div>
+
+<div class="glow glow1"></div>
+<div class="glow glow2"></div>
+
+<div class="container">
+
+<header class="header">
+    <div class="tag">A LITTLE SURPRISE FOR YOU ✨</div>
+    <h1>Our New Year Journey</h1>
+    <p>Six little moments. One special surprise. 💗</p>
+</header>
+
+<div class="progress-area">
+    <div class="progress-info">
+        <span id="progressText">Task 1 of 6</span>
+        <span id="progressPercent">0%</span>
     </div>
-  </section>
-  <nav class="task-nav" aria-label="Challenge progress" id="taskNav"></nav>
-  <main class="stage"><div class="stage-inner" id="stage"></div></main>
-  <div class="footer">MADE WITH A LITTLE EXTRA SPARKLE ✦</div>
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
 </div>
-<div class="toast" id="toast"></div>
+
+<div class="task-nav" id="taskNav"></div>
+
+<main class="card" id="stage"></main>
+
+<div class="footer">
+    Made with a little sparkle and a lot of affection 💕
+</div>
+
+</div>
+
 <script>
-const tasks=[
- {name:"Secret Door",desc:"Every adventure starts with one little click."},
- {name:"Pop Pop!",desc:"A few surprises are floating around for you."},
- {name:"Swipe & Smile",desc:"Trust your instincts. There's a little joy in every swipe."},
- {name:"Catch Me!",desc:"Catch five falling hearts before they disappear."},
- {name:"Puzzle Time",desc:"Put the pieces together to reveal what's next."},
- {name:"Big Reveal",desc:"You made it. Your New Year surprise is ready."}
-];
-let current=0,done=0,sound=false,audioCtx=null,catchCount=0,catchTimer=null,fallInterval=null,puzzle=[1,2,3,4,5,6,7,0,8],swipeIndex=0,balloonCount=0;
-const stage=document.getElementById('stage'),nav=document.getElementById('taskNav');
-function renderNav(){nav.innerHTML=tasks.map((t,i)=>`<div class="nav-step ${i===current?'active':''} ${i<done?'done':''}"><span class="num">${i<done?'✓':'0'+(i+1)}</span><span class="name">${t.name}</span></div>`).join('')}
-function progress(){document.getElementById('progressText').textContent=`${done} / 6 complete`;document.getElementById('progressFill').style.width=(done/6*100)+'%';document.getElementById('progressNote').textContent=done===6?'All surprises unlocked ✨':`${6-done} little ${6-done===1?'step':'steps'} until your surprise…`;renderNav()}
-function base(title,desc,index){return `<div class="task-meta"><span>CHALLENGE 0${index+1} <strong> / 06</strong></span><span>✦ ${index===5?'THE FINALE':'KEEP GOING'}</span></div><h2 class="task-title">${title}</h2><p class="task-desc">${desc}</p>`}
-function next(){if(done<current+1)done=current+1;progress();current=Math.min(current+1,5);render()}
-function celebrate(){for(let i=0;i<12;i++){let s=document.createElement('span');s.className='sparkle';s.textContent=['✦','♥','✧','✨'][i%4];s.style.left=(10+Math.random()*80)+'vw';s.style.top=(45+Math.random()*35)+'vh';document.body.appendChild(s);setTimeout(()=>s.remove(),1250)}}
-function toast(msg){let el=document.getElementById('toast');el.textContent=msg;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),1600)}
-function render(){
- clearInterval(catchTimer);clearInterval(fallInterval);
- progress();
- if(current===0)taskOne();if(current===1)taskTwo();if(current===2)taskThree();if(current===3)taskFour();if(current===4)taskFive();if(current===5)taskSix();
+"use strict";
+
+const stage = document.getElementById("stage");
+const progressFill = document.getElementById("progressFill");
+const progressText = document.getElementById("progressText");
+const progressPercent = document.getElementById("progressPercent");
+const taskNav = document.getElementById("taskNav");
+
+let currentTask = 1;
+let completedTasks = new Set();
+let heartInterval = null;
+
+function updateProgress() {
+    const percent = Math.round((completedTasks.size / 6) * 100);
+
+    progressFill.style.width = percent + "%";
+    progressPercent.textContent = percent + "%";
+    progressText.textContent = "Task " + currentTask + " of 6";
+
+    taskNav.innerHTML = "";
+
+    for (let i = 1; i <= 6; i++) {
+        const button = document.createElement("button");
+        button.className = "nav-dot";
+
+        if (i === currentTask) button.classList.add("active");
+        if (completedTasks.has(i)) button.classList.add("completed");
+
+        button.textContent = completedTasks.has(i) ? "✓" : i;
+
+        button.onclick = () => {
+            if (i <= currentTask || completedTasks.has(i)) {
+                currentTask = i;
+                renderTask();
+            }
+        };
+
+        taskNav.appendChild(button);
+    }
 }
-function taskOne(){stage.innerHTML=base('The Secret Door','A little mystery is waiting on the other side. Tap to see what happens.',0)+`<div class="play-area"><div class="center"><button class="door" id="door" aria-label="Open the secret door">✦</button><div class="hint" id="doorHint">TAP THE DOOR TO BEGIN</div></div></div><div class="center"><button class="primary hidden" id="doorNext">Continue ✦</button></div>`;
- document.getElementById('door').onclick=()=>{document.getElementById('door').classList.add('open');document.getElementById('doorHint').textContent='A little sparkle just for you ✨';document.getElementById('doorNext').classList.remove('hidden');chime();celebrate()};document.getElementById('doorNext').onclick=next}
-function taskTwo(){balloonCount=0;stage.innerHTML=base('Pop Pop!','Tap every balloon and collect the tiny surprises hiding inside.',1)+`<div class="play-area"><div style="width:100%"><div class="score center" id="balloonScore">0 / 8 popped</div><div class="balloon-field" id="balloonField">${Array.from({length:8},(_,i)=>`<button class="balloon" aria-label="Pop balloon ${i+1}" style="animation-delay:${i*.16}s">♥</button>`).join('')}</div></div></div><div class="center"><button class="primary hidden" id="balloonNext">Continue ✦</button><div class="hint">A little message is hiding in each one.</div></div>`;
- document.querySelectorAll('.balloon').forEach((b,i)=>b.onclick=()=>{if(b.classList.contains('popped'))return;b.classList.add('popped');balloonCount++;document.getElementById('balloonScore').textContent=`${balloonCount} / 8 popped`;toast(['You bring the sparkle ✨','A little joy for you 💗','Keep shining!'][i%3]);chime();if(balloonCount===8){celebrate();document.getElementById('balloonNext').classList.remove('hidden')}});document.getElementById('balloonNext').onclick=next}
-const cards=[['🌷','You make ordinary days feel a little more special.'],['🌙','Some people make the whole world feel softer.'],['✨','Here's to more laughter, more adventures and more little moments.'],['🫶','The best part of a new year is who you share it with.']];
-function taskThree(){swipeIndex=0;stage.innerHTML=base('Swipe & Smile','Swipe each card left or right, or use the buttons below. Four little thoughts are waiting.',2)+`<div class="play-area" style="flex-direction:column"><div class="swipe-zone" id="swipeZone"><div class="swipe-card" id="swipeCard"><div class="emoji">🌷</div><p></p></div></div><div class="swipe-actions"><button class="round-action" id="swipeLeft" aria-label="Swipe left">←</button><button class="round-action" id="swipeRight" aria-label="Swipe right">→</button></div><div class="hint" id="swipeCount">01 / 04</div></div><div class="center"><button class="primary hidden" id="swipeNext">Continue ✦</button></div>`;
- const card=document.getElementById('swipeCard');function show(){card.innerHTML=`<div class="emoji">${cards[swipeIndex][0]}</div><p>${cards[swipeIndex][1]}</p>`;document.getElementById('swipeCount').textContent=`0${swipeIndex+1} / 04`}
- function move(dir){if(swipeIndex>=cards.length)return;card.style.transform=`translateX(${dir*150}px) rotate(${dir*10}deg)`;card.style.opacity='0';setTimeout(()=>{swipeIndex++;if(swipeIndex>=cards.length){card.innerHTML='<div class="emoji">💖</div><p>Every swipe brought a little more sunshine.</p>';card.style.transform='';card.style.opacity='1';document.getElementById('swipeCount').textContent='04 / 04';document.getElementById('swipeNext').classList.remove('hidden')}else{card.style.transition='none';card.style.transform='';card.style.opacity='1';show();requestAnimationFrame(()=>card.style.transition='transform .2s,opacity .2s')}chime()},180)}
- show();document.getElementById('swipeLeft').onclick=()=>move(-1);document.getElementById('swipeRight').onclick=()=>move(1);let sx=0;card.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});card.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>35)move(dx>0?1:-1)},{passive:true});card.addEventListener('pointerdown',e=>sx=e.clientX);card.addEventListener('pointerup',e=>{let dx=e.clientX-sx;if(Math.abs(dx)>55)move(dx>0?1:-1)});document.getElementById('swipeNext').onclick=next}
-function taskFour(){catchCount=0;stage.innerHTML=base('Catch Me!','Tap the hearts as they fall. Catch five to unlock the next surprise.',3)+`<div class="play-area" style="display:block"><div class="score center" id="catchScore">0 / 5 hearts caught</div><div class="catch-field" id="catchField"></div></div><div class="center"><button class="primary hidden" id="catchNext">Continue ✦</button><div class="hint">Ready, steady, catch!</div></div>`;
- let field=document.getElementById('catchField');function spawn(){if(catchCount>=5)return;let h=document.createElement('button');h.className='fall-heart';h.textContent=['💗','💖','💕','❤️'][Math.floor(Math.random()*4)];h.style.left=(5+Math.random()*85)+'%';h.style.animationDuration=(2.6+Math.random()*1.4)+'s';field.appendChild(h);h.onclick=()=>{if(h.dataset.caught)return;h.dataset.caught='1';catchCount++;h.remove();document.getElementById('catchScore').textContent=`${catchCount} / 5 hearts caught`;chime();if(catchCount===5){clearInterval(fallInterval);celebrate();document.getElementById('catchNext').classList.remove('hidden')}};setTimeout(()=>h.remove(),4500)}
- spawn();fallInterval=setInterval(spawn,700);document.getElementById('catchNext').onclick=next}
-function taskFive(){puzzle=[1,2,3,4,5,6,7,0,8];stage.innerHTML=base('Puzzle Time','Slide the tiles into order. Put the empty space at the end to reveal the picture.',4)+`<div class="play-area" style="flex-direction:column"><div class="puzzle" id="puzzle"></div><div class="hint" id="puzzleHint">Tap a tile beside the empty space.</div></div><div class="center"><button class="primary hidden" id="puzzleNext">Continue ✦</button><button class="secondary" id="puzzleReset" style="margin-left:8px">Reset puzzle</button></div>`;
- function draw(){let p=document.getElementById('puzzle');p.innerHTML=puzzle.map((n,i)=>`<button class="tile ${n===0?'blank':''}" data-i="${i}" aria-label="${n||'Empty'}">${n===0?'':n}</button>`).join('');p.querySelectorAll('.tile').forEach(b=>b.onclick=()=>{let i=+b.dataset.i,z=puzzle.indexOf(0);if([z-3,z+3,z-1,z+1].includes(i)&&!(Math.abs(z-i)===1&&Math.floor(z/3)!==Math.floor(i/3))){[puzzle[i],puzzle[z]]=[puzzle[z],puzzle[i]];draw();if(puzzle.every((v,j)=>v===j+1||j===8&&v===0)){document.getElementById('puzzleHint').textContent='Perfect! You put it all together. ✨';document.getElementById('puzzleNext').classList.remove('hidden');celebrate();chime()}}})}
- draw();document.getElementById('puzzleReset').onclick=()=>{puzzle=[1,2,3,4,5,6,7,0,8];draw()};document.getElementById('puzzleNext').onclick=next}
-function taskSix(){stage.innerHTML=base('The Big Reveal','You made it through every little challenge. Now, one last moment…',5)+`<div class="play-area"><div class="final-screen"><div class="final-heart">💖</div><h2>Happy New Year,<br><span class="gradient">My Special One!</span></h2><p>May this year bring you endless reasons to smile, beautiful new memories, peaceful days and all the happiness your heart can hold. Here's to more laughter, little adventures and moments worth keeping. You make life brighter. ❤️</p><div style="margin-top:22px;color:#ffd58a;font-size:13px;letter-spacing:.12em">CHEERS TO US & THE YEAR AHEAD ✨</div></div></div><div class="center"><button class="primary" id="againBtn">Experience it again ↻</button></div>`;done=6;progress();celebrate();setTimeout(celebrate,500);document.getElementById('againBtn').onclick=()=>{current=0;done=0;render()}}
-function chime(){if(!sound)return;try{audioCtx=audioCtx||new(window.AudioContext||window.webkitAudioContext)();let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.connect(g);g.connect(audioCtx.destination);o.frequency.value=660;o.type='sine';g.gain.setValueAtTime(.07,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(.001,audioCtx.currentTime+.18);o.start();o.stop(audioCtx.currentTime+.18)}catch(e){}}
-document.getElementById('soundBtn').onclick=()=>{sound=!sound;document.getElementById('soundBtn').textContent=sound?'♫ Sound on':'♫ Sound off';if(sound)chime()};
-render();
+
+function base(title, description, taskNumber) {
+    return `
+        <div class="task-number">SPECIAL MOMENT ${taskNumber} / 6</div>
+        <h2>${title}</h2>
+        <p class="description">${description}</p>
+    `;
+}
+
+function completeTask(taskNumber) {
+    completedTasks.add(taskNumber);
+    currentTask = taskNumber + 1;
+    renderTask();
+}
+
+function renderTask() {
+    if (heartInterval) {
+        clearInterval(heartInterval);
+        heartInterval = null;
+    }
+
+    updateProgress();
+
+    switch (currentTask) {
+        case 1:
+            renderTask1();
+            break;
+        case 2:
+            renderTask2();
+            break;
+        case 3:
+            renderTask3();
+            break;
+        case 4:
+            renderTask4();
+            break;
+        case 5:
+            renderTask5();
+            break;
+        case 6:
+            renderTask6();
+            break;
+    }
+}
+
+/* TASK 1 */
+
+function renderTask1() {
+    stage.innerHTML = base(
+        "The Secret Door 🚪",
+        "Every beautiful journey begins with a little curiosity. Open the door to discover what awaits you.",
+        1
+    ) + `
+        <div class="door" id="door">
+            💗
+            <span class="door-knob">●</span>
+        </div>
+        <p id="doorText" class="description">Tap the door to open it.</p>
+        <button class="btn hidden" id="next1">Continue ✨</button>
+    `;
+
+    document.getElementById("door").onclick = function() {
+        this.classList.add("open");
+
+        document.getElementById("doorText").textContent =
+            "A little surprise is waiting just for you! 💕";
+
+        document.getElementById("next1").classList.remove("hidden");
+
+        createSparkles();
+    };
+
+    document.getElementById("next1").onclick = () => completeTask(1);
+}
+
+/* TASK 2 */
+
+function renderTask2() {
+    stage.innerHTML = base(
+        "Pop Pop! 🎈",
+        "Pop all 8 balloons to release the little wishes hidden inside them.",
+        2
+    ) + `
+        <p class="score" id="balloonScore">Balloons remaining: 8</p>
+        <div class="balloon-area" id="balloonArea"></div>
+        <p id="balloonMessage" class="description"></p>
+        <button class="btn hidden" id="next2">Continue 💖</button>
+    `;
+
+    const area = document.getElementById("balloonArea");
+    const colors = [
+        "#ff6fae", "#a78bfa", "#ff91c8", "#8b7cff",
+        "#ffb4d2", "#c59aff", "#ff78a8", "#bd8cff"
+    ];
+
+    let popped = 0;
+
+    for (let i = 0; i < 8; i++) {
+        const balloon = document.createElement("div");
+        balloon.className = "balloon";
+        balloon.style.background = colors[i];
+
+        balloon.onclick = function() {
+            if (balloon.classList.contains("popped")) return;
+
+            balloon.classList.add("popped");
+            popped++;
+
+            document.getElementById("balloonScore").textContent =
+                "Balloons remaining: " + (8 - popped);
+
+            createSparkles();
+
+            if (popped === 8) {
+                document.getElementById("balloonMessage").textContent =
+                    "All wishes released! May your year be full of happiness. 💗";
+
+                document.getElementById("next2").classList.remove("hidden");
+            }
+        };
+
+        area.appendChild(balloon);
+    }
+
+    document.getElementById("next2").onclick = () => completeTask(2);
+}
+
+/* TASK 3 */
+
+function renderTask3() {
+    const thoughts = [
+        {
+            emoji: "🌸",
+            text: "Your smile has a magical way of making ordinary moments special."
+        },
+        {
+            emoji: "🌙",
+            text: "Even the simplest moments become beautiful when shared with you."
+        },
+        {
+            emoji: "✨",
+            text: "You bring a little extra sparkle into every day."
+        },
+        {
+            emoji: "💗",
+            text: "Here's to creating countless more beautiful memories together."
+        }
+    ];
+
+    let index = 0;
+
+    stage.innerHTML = base(
+        "Swipe & Smile 💕",
+        "Swipe each card left or right, or use the buttons below. Four little thoughts are waiting.",
+        3
+    ) + `
+        <div class="swipe-area">
+            <div class="swipe-card" id="swipeCard">
+                <div class="emoji" id="swipeEmoji">🌸</div>
+                <p id="swipeText"></p>
+            </div>
+        </div>
+
+        <div class="swipe-counter" id="swipeCounter">1 / 4</div>
+
+        <button class="btn secondary" id="prevCard">← Previous</button>
+        <button class="btn" id="nextCard">Next →</button>
+
+        <button class="btn hidden" id="next3">Continue 💖</button>
+    `;
+
+    const card = document.getElementById("swipeCard");
+
+    function showCard() {
+        document.getElementById("swipeEmoji").textContent = thoughts[index].emoji;
+        document.getElementById("swipeText").textContent = thoughts[index].text;
+        document.getElementById("swipeCounter").textContent =
+            (index + 1) + " / " + thoughts.length;
+
+        document.getElementById("prevCard").classList.toggle("hidden", index === 0);
+        document.getElementById("nextCard").classList.toggle(
+            "hidden",
+            index === thoughts.length - 1
+        );
+
+        document.getElementById("next3").classList.toggle(
+            "hidden",
+            index !== thoughts.length - 1
+        );
+    }
+
+    document.getElementById("prevCard").onclick = () => {
+        if (index > 0) {
+            index--;
+            showCard();
+        }
+    };
+
+    document.getElementById("nextCard").onclick = () => {
+        if (index < thoughts.length - 1) {
+            index++;
+            showCard();
+        }
+    };
+
+    let startX = 0;
+
+    card.addEventListener("touchstart", function(event) {
+        startX = event.touches[0].clientX;
+    }, { passive: true });
+
+    card.addEventListener("touchend", function(event) {
+        const endX = event.changedTouches[0].clientX;
+        const difference = endX - startX;
+
+        if (Math.abs(difference) > 50) {
+            if (difference < 0 && index < thoughts.length - 1) {
+                index++;
+            } else if (difference > 0 && index > 0) {
+                index--;
+            }
+
+            showCard();
+        }
+    }, { passive: true });
+
+    showCard();
+
+    document.getElementById("next3").onclick = () => completeTask(3);
+}
+
+/* TASK 4 */
+
+function renderTask4() {
+    stage.innerHTML = base(
+        "Catch My Heart 💗",
+        "Catch 5 falling hearts! Tap each heart before it disappears.",
+        4
+    ) + `
+        <p class="score" id="heartScore">Hearts caught: 0 / 5</p>
+        <div class="heart-area" id="heartArea"></div>
+        <p id="heartMessage" class="description"></p>
+        <button class="btn hidden" id="next4">Continue 💞</button>
+    `;
+
+    const area = document.getElementById("heartArea");
+    let caught = 0;
+
+    function createHeart() {
+        if (caught >= 5) return;
+
+        const heart = document.createElement("span");
+        heart.className = "falling-heart";
+        heart.textContent = ["💗", "💖", "💕", "💘"][
+            Math.floor(Math.random() * 4)
+        ];
+
+        heart.style.left = Math.random() * Math.max(0, area.clientWidth - 35) + "px";
+
+        heart.onclick = function() {
+            if (heart.dataset.caught) return;
+
+            heart.dataset.caught = "true";
+            caught++;
+            heart.remove();
+
+            document.getElementById("heartScore").textContent =
+                "Hearts caught: " + caught + " / 5";
+
+            createSparkles();
+
+            if (caught >= 5) {
+                clearInterval(heartInterval);
+                heartInterval = null;
+
+                document.getElementById("heartMessage").textContent =
+                    "You caught them all! Here's one more heart for you. 💗";
+
+                document.getElementById("next4").classList.remove("hidden");
+            }
+        };
+
+        area.appendChild(heart);
+
+        setTimeout(() => {
+            if (heart.parentNode) heart.remove();
+        }, 3000);
+    }
+
+    heartInterval = setInterval(createHeart, 700);
+    createHeart();
+
+    document.getElementById("next4").onclick = () => completeTask(4);
+}
+
+/* TASK 5 */
+
+function renderTask5() {
+    stage.innerHTML = base(
+        "Puzzle Time 🧩",
+        "One little piece is missing. Move the tiles and complete the puzzle.",
+        5
+    ) + `
+        <div class="puzzle" id="puzzle"></div>
+        <p class="description" id="puzzleMessage">
+            Hint: Move the 8 tile into the empty space.
+        </p>
+        <button class="btn hidden" id="next5">Continue ✨</button>
+    `;
+
+    let tiles = [1, 2, 3, 4, 5, 6, 7, 0, 8];
+
+    const puzzle = document.getElementById("puzzle");
+
+    function renderPuzzle() {
+        puzzle.innerHTML = "";
+
+        tiles.forEach((value, index) => {
+            const tile = document.createElement("button");
+            tile.className = "puzzle-tile";
+
+            if (value === 0) {
+                tile.classList.add("empty");
+                tile.textContent = "";
+            } else {
+                tile.textContent = value;
+            }
+
+            tile.onclick = () => moveTile(index);
+            puzzle.appendChild(tile);
+        });
+    }
+
+    function moveTile(index) {
+        const emptyIndex = tiles.indexOf(0);
+
+        const row = Math.floor(index / 3);
+        const col = index % 3;
+
+        const emptyRow = Math.floor(emptyIndex / 3);
+        const emptyCol = emptyIndex % 3;
+
+        const adjacent =
+            Math.abs(row - emptyRow) + Math.abs(col - emptyCol) === 1;
+
+        if (!adjacent) return;
+
+        [tiles[index], tiles[emptyIndex]] =
+            [tiles[emptyIndex], tiles[index]];
+
+        renderPuzzle();
+
+        if (tiles.join(",") === "1,2,3,4,5,6,7,8,0") {
+            document.getElementById("puzzleMessage").textContent =
+                "Puzzle completed! You're amazing. 💖";
+
+            document.getElementById("next5").classList.remove("hidden");
+            createSparkles();
+        }
+    }
+
+    renderPuzzle();
+
+    document.getElementById("next5").onclick = () => completeTask(5);
+}
+
+/* TASK 6 */
+
+function renderTask6() {
+    completedTasks.add(6);
+    currentTask = 6;
+    updateProgress();
+
+    stage.innerHTML = `
+        <div class="final-message">
+            <div class="task-number">YOUR FINAL SURPRISE 💌</div>
+
+            <h2>Happy New Year, My Special One! 🎆</h2>
+
+            <div class="big-heart">💖</div>
+
+            <p>
+                As this new year begins, I hope it brings you endless happiness,
+                beautiful memories, peaceful days, and countless reasons to smile.
+            </p>
+
+            <p>
+                Thank you for being such a wonderful part of my world.
+                May every new day bring us more laughter, more moments,
+                and more reasons to cherish what we have.
+            </p>
+
+            <p>
+                Here's to a beautiful year ahead, filled with warmth,
+                happiness, and unforgettable memories. ✨
+            </p>
+
+            <h2 style="margin-top:25px;">Happy New Year! 🥂</h2>
+
+            <p style="color:#ff9bc8;">
+                Sending you the biggest hug and the sweetest wishes. 💕
+            </p>
+
+            <button class="btn" id="restart">Experience Again 🔄</button>
+        </div>
+    `;
+
+    createSparkles();
+
+    document.getElementById("restart").onclick = () => {
+        currentTask = 1;
+        completedTasks.clear();
+        renderTask();
+    };
+}
+
+/* SPARKLES */
+
+function createSparkles() {
+    const symbols = ["✨", "💖", "💕", "🌸", "⭐"];
+
+    for (let i = 0; i < 12; i++) {
+        const sparkle = document.createElement("span");
+        sparkle.className = "sparkle";
+
+        sparkle.textContent =
+            symbols[Math.floor(Math.random() * symbols.length)];
+
+        sparkle.style.left = Math.random() * 100 + "vw";
+        sparkle.style.top = Math.random() * 100 + "vh";
+
+        document.body.appendChild(sparkle);
+
+        setTimeout(() => sparkle.remove(), 1500);
+    }
+}
+
+/* INITIALIZE */
+
+renderTask();
 </script>
+
 </body>
 </html>
